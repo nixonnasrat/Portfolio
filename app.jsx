@@ -76,7 +76,13 @@ function App() {
       <header id="top">
         <div className="wrap bar">
           <a className="brand" href="#top">
-            <img src="/nixon.jpg" style={{borderRadius:"50%",objectFit:"cover"}} width="37" height="37" alt="" />
+            <img
+              src="/nixon.jpg"
+              style={{ borderRadius: "50%", objectFit: "cover" }}
+              width="37"
+              height="37"
+              alt=""
+            />
             Nixon Nasrat
           </a>
           <nav className={menu ? "open" : ""} onClick={() => toggle(false)}>
@@ -188,6 +194,61 @@ function App() {
                     </button>
                   ))}
                 </div>
+              </div>
+            </article>
+            <article>
+              <div>
+                <div className="mono badge">Personal project</div>
+                <h3>EnviroTrack</h3>
+                <p>
+                  What happens when a water sensor stops reporting? I built
+                  EnviroTrack to explore that question using six simulated
+                  stations along a fictional creek.
+                </p>
+                <p>
+                  Open <b>Fern Gully</b> and look for gaps in the chart. After
+                  15 minutes without a reading, the dashboard hides the old
+                  water level and logs the outage.
+                </p>
+                <div className="tags">
+                  {[
+                    "React",
+                    "TypeScript",
+                    "Node.js",
+                    "PostgreSQL",
+                    "MQTT",
+                    "Python",
+                  ].map((t) => (
+                    <span key={t}>{t}</span>
+                  ))}
+                </div>
+                <div className="buttons">
+                  <a
+                    className="btn"
+                    href="https://envirotrack-nixon.onrender.com"
+                    aria-label="Open EnviroTrack live app"
+                  >
+                    Open app <ArrowUpRight size={16} />
+                  </a>
+                  <a
+                    href={github + "/EnviroTrack"}
+                    className="textlink"
+                    aria-label="EnviroTrack source code on GitHub"
+                  >
+                    <Code2 size={18} /> Source code
+                  </a>
+                </div>
+              </div>
+              <div className="screen">
+                <a href="/envirotrack.png">
+                  <img
+                    loading="lazy"
+                    src="/envirotrack.png"
+                    alt="EnviroTrack map of six simulated stations and the water level history at Cedar Crossing"
+                    width="1400"
+                    height="1048"
+                  />
+                </a>
               </div>
             </article>
             <h3 className="course">QUT coursework</h3>
